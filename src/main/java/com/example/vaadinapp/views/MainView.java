@@ -13,7 +13,7 @@ import org.springframework.beans.factory.annotation.Value;
 /**
  * Main view of the Vaadin application demonstrating session clustering.
  */
-@Route("")
+@Route("main")
 public class MainView extends VerticalLayout {
 
     @Value("${server.port:8080}")
